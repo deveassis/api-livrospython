@@ -40,8 +40,6 @@ Exemplo de um livro armazenado:
 O armazenamento dos livros é feito em memória, usando uma lista de dicionários para simulação.
 
 ## 5. Como Executar
-Certifique-se de ter Python e Flask instalados.
-
 Salve o arquivo com a API (app.py, por exemplo).
 
 Execute o comando:
